@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zhy.autolayout.AutoRelativeLayout android:id="@id/mHomeCrRoot" android:background="#ff000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zhy.autolayout.AutoLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.zhy.autolayout.AutoRelativeLayout android:gravity="center_vertical" android:id="@id/mLayoutTitle" android:background="@color/color_191a23" android:layout_width="match_parent" android:layout_height="0.0dp">
+            <TextView android:textSize="36.0px" android:textStyle="bold|italic" android:textColor="@color/color_ffffff" android:gravity="center" android:id="@id/mCinemaTitle" android:paddingLeft="30.0px" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:singleLine="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/mVodImageLogo" android:layout_width="136.0px" android:layout_height="37.0px" android:layout_marginLeft="28.0px" android:src="@drawable/ic_xuper_wordmark" android:scaleType="fitStart" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/mVodImageAiYuce" android:background="@drawable/icon_ai_yuce" android:visibility="gone" android:layout_width="70.0px" android:layout_height="70.0px" android:layout_marginLeft="40.0px" android:layout_marginRight="31.0px" android:scaleType="fitCenter" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </com.zhy.autolayout.AutoRelativeLayout>
+        <include android:layout_gravity="center_horizontal" android:id="@id/mIncludePassword" android:visibility="gone" android:layout_width="520.0px" android:layout_height="400.0px" android:layout_marginTop="200.0px" layout="@layout/dialog_input_password" />
+        <include android:layout_gravity="center_horizontal" android:id="@id/mIncludeBindNotication" android:visibility="gone" android:layout_width="600.0px" android:layout_height="460.0px" android:layout_marginTop="200.0px" layout="@layout/dialog_notification_bind_email_or_phone" />
+        <com.mobile.brasiltv.view.KoocanEmptyView android:id="@id/mLoadingView" android:layout_width="match_parent" android:layout_height="match_parent" app:emptyShowType="loading" />
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/mRefreshLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/mRvCr" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="15.0px" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    </com.zhy.autolayout.AutoLinearLayout>
+    <com.zhy.autolayout.AutoRelativeLayout android:id="@id/mHomeCrFloatBall" android:paddingRight="30.0px" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="140.0px" android:layout_height="140.0px" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <ImageView android:id="@id/mHomeCrFloatRobot" android:layout_width="110.0px" android:layout_height="110.0px" android:src="@drawable/home_cr_float_robot" android:scaleType="fitCenter" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@null" />
+        <ImageView android:id="@id/mHomeCrFloatClose" android:layout_width="26.0px" android:layout_height="26.0px" android:src="@mipmap/home_cr_float_close" android:scaleType="fitCenter" android:layout_below="@id/mHomeCrFloatRobot" android:layout_centerHorizontal="true" android:contentDescription="@string/vod_close" />
+    </com.zhy.autolayout.AutoRelativeLayout>
+</com.zhy.autolayout.AutoRelativeLayout>

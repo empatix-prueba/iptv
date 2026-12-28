@@ -1,0 +1,111 @@
+.class public final Ln6/o$f;
+.super Lkotlin/jvm/internal/l;
+.source "SourceFile"
+
+# interfaces
+.implements Lfa/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ln6/o;->F(Lcom/mobile/brasiltv/db/SwitchAccountBean;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic e:Ln6/o;
+
+
+# direct methods
+.method public constructor <init>(Ln6/o;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ln6/o$f;->e:Ln6/o;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/l;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/mobile/brasiltv/db/SwitchAccountBean;)V
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Ln6/o$f;->e:Ln6/o;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-static {v0}, Ln6/o;->s(Ln6/o;)Ljava/util/ArrayList;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 10
+    .line 11
+    iget-object p1, p0, Ln6/o$f;->e:Ln6/o;
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {p1}, Ln6/o;->x()Ll6/g;
+
+    .line 15
+    move-result-object p1
+
+    .line 16
+    .line 17
+    iget-object v0, p0, Ln6/o$f;->e:Ln6/o;
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-static {v0}, Ln6/o;->s(Ln6/o;)Ljava/util/ArrayList;
+
+    .line 21
+    move-result-object v0
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-interface {p1, v0}, Ll6/g;->f2(Ljava/util/ArrayList;)V
+
+    .line 25
+    return-void
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    .line 2
+    check-cast p1, Lcom/mobile/brasiltv/db/SwitchAccountBean;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Ln6/o$f;->a(Lcom/mobile/brasiltv/db/SwitchAccountBean;)V
+
+    .line 6
+    .line 7
+    sget-object p1, Lt9/r;->a:Lt9/r;
+
+    .line 8
+    return-object p1
+.end method

@@ -1,0 +1,154 @@
+.class public Lk4/c$a;
+.super Lj4/c;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lk4/c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "a"
+.end annotation
+
+
+# instance fields
+.field public final synthetic H:Lk4/c;
+
+
+# direct methods
+.method public constructor <init>(Lk4/c;)V
+    .locals 0
+
+    .line 1
+    .line 2
+    iput-object p1, p0, Lk4/c$a;->H:Lk4/c;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {p0}, Lj4/c;-><init>()V
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public c()Landroid/animation/ValueAnimator;
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x4
+
+    .line 2
+    .line 3
+    new-array v1, v0, [F
+
+    .line 4
+    .line 5
+    .line 6
+    fill-array-data v1, :array_0
+
+    .line 7
+    .line 8
+    new-instance v2, Lh4/d;
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {v2, p0}, Lh4/d;-><init>(Lj4/e;)V
+
+    .line 12
+    .line 13
+    new-array v0, v0, [F
+
+    .line 14
+    .line 15
+    .line 16
+    fill-array-data v0, :array_1
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {v2, v1, v0}, Lh4/d;->l([F[F)Lh4/d;
+
+    .line 20
+    move-result-object v0
+
+    .line 21
+    .line 22
+    const-wide/16 v2, 0x514
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v0, v2, v3}, Lh4/d;->c(J)Lh4/d;
+
+    .line 26
+    move-result-object v0
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v0, v1}, Lh4/d;->d([F)Lh4/d;
+
+    .line 30
+    move-result-object v0
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v0}, Lh4/d;->b()Landroid/animation/ObjectAnimator;
+
+    .line 34
+    move-result-object v0
+
+    .line 35
+    return-object v0
+
+    .line 36
+    nop
+
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    :array_0
+    .array-data 4
+        0x0
+        0x3eb33333    # 0.35f
+        0x3f333333    # 0.7f
+        0x3f800000    # 1.0f
+    .end array-data
+
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    :array_1
+    .array-data 4
+        0x3f800000    # 1.0f
+        0x0
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+    .end array-data
+.end method

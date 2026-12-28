@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zhy.autolayout.AutoLinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="30.0px" android:layout_height="30.0px" android:layout_marginRight="12.0px" android:src="@drawable/ic_payment_problem" android:contentDescription="@null" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/payment_problem_label" android:includeFontPadding="false" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffe2ad2e" android:gravity="center_vertical" android:id="@id/mTvPaymentEmail" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0px" android:includeFontPadding="false" />
+</com.zhy.autolayout.AutoLinearLayout>

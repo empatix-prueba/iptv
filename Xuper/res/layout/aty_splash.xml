@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zhy.autolayout.AutoFrameLayout android:background="#ff000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.zhy.autolayout.AutoRelativeLayout android:id="@id/mLayoutSplash" android:background="#ff000000" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/ivSplashWordmark" android:layout_width="480.0px" android:layout_height="155.0px" android:src="@drawable/ic_xuper_wordmark" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+        <TextView android:textSize="24.0px" android:textColor="#ff787886" android:id="@id/mTextVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="64.0px" android:text="V6.8.1" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </com.zhy.autolayout.AutoRelativeLayout>
+    <ImageView android:id="@id/mImageAdvert" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <Button android:textSize="24.0px" android:textColor="@color/color_ffffff" android:layout_gravity="right" android:id="@id/skipBtn" android:background="@drawable/shape_skip_ad_btn_bg" android:visibility="gone" android:layout_width="140.0px" android:layout_height="60.0px" android:layout_marginTop="30.0px" android:layout_marginRight="30.0px" android:text="5s skip" android:textAllCaps="false" />
+    <Button android:textSize="24.0px" android:textColor="@color/color_e6e6e6" android:layout_gravity="right|bottom" android:id="@id/btnVersion" android:background="@drawable/shape_splash_version_bg" android:visibility="gone" android:layout_width="120.0px" android:layout_height="32.0px" android:layout_marginRight="30.0px" android:layout_marginBottom="30.0px" android:text="v: 6.8.1" android:textAllCaps="false" />
+</com.zhy.autolayout.AutoFrameLayout>

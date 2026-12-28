@@ -1,0 +1,373 @@
+.class public abstract Lio/appmetrica/analytics/impl/dm;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Ljava/util/Set;
+
+.field public static final b:Lio/appmetrica/analytics/coreutils/internal/time/SystemTimeProvider;
+
+.field public static final c:Lio/appmetrica/analytics/impl/D3;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 6
+
+    .line 1
+    .line 2
+    const-string/jumbo v0, "appmetrica_clids"
+
+    .line 3
+    .line 4
+    const-string/jumbo v1, "appmetrica_device_id_hash"
+
+    .line 5
+    .line 6
+    const-string/jumbo v2, "appmetrica_device_id"
+
+    .line 7
+    .line 8
+    const-string/jumbo v3, "appmetrica_get_ad_url"
+
+    .line 9
+    .line 10
+    const-string/jumbo v4, "appmetrica_report_ad_url"
+
+    .line 11
+    .line 12
+    const-string/jumbo v5, "appmetrica_uuid"
+
+    .line 13
+    .line 14
+    .line 15
+    filled-new-array/range {v0 .. v5}, [Ljava/lang/String;
+
+    .line 16
+    move-result-object v0
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-static {v0}, Lu9/i0;->f([Ljava/lang/Object;)Ljava/util/Set;
+
+    .line 20
+    move-result-object v0
+
+    .line 21
+    .line 22
+    sput-object v0, Lio/appmetrica/analytics/impl/dm;->a:Ljava/util/Set;
+
+    .line 23
+    .line 24
+    new-instance v0, Lio/appmetrica/analytics/coreutils/internal/time/SystemTimeProvider;
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-direct {v0}, Lio/appmetrica/analytics/coreutils/internal/time/SystemTimeProvider;-><init>()V
+
+    .line 28
+    .line 29
+    sput-object v0, Lio/appmetrica/analytics/impl/dm;->b:Lio/appmetrica/analytics/coreutils/internal/time/SystemTimeProvider;
+
+    .line 30
+    .line 31
+    new-instance v0, Lio/appmetrica/analytics/impl/D3;
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-direct {v0}, Lio/appmetrica/analytics/impl/D3;-><init>()V
+
+    .line 35
+    .line 36
+    sput-object v0, Lio/appmetrica/analytics/impl/dm;->c:Lio/appmetrica/analytics/impl/D3;
+
+    .line 37
+    return-void
+.end method
+
+.method public static final a(Lio/appmetrica/analytics/impl/gm;Ljava/util/Collection;Ljava/util/Map;Lfa/a;)Z
+    .locals 6
+
+    const/4 v0, 0x1
+
+    if-eqz p1, :cond_a
+
+    .line 2
+    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto/16 :goto_3
+
+    .line 3
+    :cond_0
+    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    goto/16 :goto_3
+
+    .line 4
+    :cond_1
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_2
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_a
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    .line 5
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    sparse-switch v2, :sswitch_data_0
+
+    goto/16 :goto_1
+
+    :sswitch_0
+    const-string/jumbo v2, "appmetrica_device_id"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    goto/16 :goto_1
+
+    .line 6
+    :cond_3
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/gm;->a:Ljava/lang/String;
+
+    .line 7
+    invoke-static {v1}, Lio/appmetrica/analytics/impl/dm;->a(Ljava/lang/String;)Z
+
+    move-result v1
+
+    goto :goto_0
+
+    :sswitch_1
+    const-string/jumbo v2, "appmetrica_report_ad_url"
+
+    .line 8
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    goto :goto_1
+
+    .line 9
+    :cond_4
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/gm;->j:Ljava/lang/String;
+
+    .line 10
+    invoke-static {v1}, Lio/appmetrica/analytics/impl/dm;->a(Ljava/lang/String;)Z
+
+    move-result v1
+
+    goto :goto_0
+
+    :sswitch_2
+    const-string/jumbo v2, "appmetrica_clids"
+
+    .line 11
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_5
+
+    goto :goto_1
+
+    .line 12
+    :cond_5
+    sget-object v1, Lio/appmetrica/analytics/impl/dm;->c:Lio/appmetrica/analytics/impl/D3;
+
+    .line 13
+    invoke-interface {p3}, Lfa/a;->invoke()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lio/appmetrica/analytics/impl/A3;
+
+    .line 14
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p2, p0, v2}, Lio/appmetrica/analytics/impl/D3;->a(Ljava/util/Map;Lio/appmetrica/analytics/impl/gm;Lio/appmetrica/analytics/impl/A3;)Z
+
+    move-result v1
+
+    goto :goto_0
+
+    :sswitch_3
+    const-string/jumbo v2, "appmetrica_device_id_hash"
+
+    .line 15
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_6
+
+    goto :goto_1
+
+    .line 16
+    :cond_6
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/gm;->b:Ljava/lang/String;
+
+    .line 17
+    invoke-static {v1}, Lio/appmetrica/analytics/impl/dm;->a(Ljava/lang/String;)Z
+
+    move-result v1
+
+    goto :goto_0
+
+    :sswitch_4
+    const-string/jumbo v2, "appmetrica_get_ad_url"
+
+    .line 18
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_7
+
+    goto :goto_1
+
+    .line 19
+    :cond_7
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/gm;->i:Ljava/lang/String;
+
+    .line 20
+    invoke-static {v1}, Lio/appmetrica/analytics/impl/dm;->a(Ljava/lang/String;)Z
+
+    move-result v1
+
+    goto :goto_0
+
+    :sswitch_5
+    const-string/jumbo v2, "appmetrica_uuid"
+
+    .line 21
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    goto :goto_1
+
+    .line 22
+    :cond_8
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/gm;->d:Ljava/lang/String;
+
+    .line 23
+    invoke-static {v1}, Lio/appmetrica/analytics/impl/dm;->a(Ljava/lang/String;)Z
+
+    move-result v1
+
+    :goto_0
+    if-nez v1, :cond_2
+
+    goto :goto_2
+
+    .line 24
+    :goto_1
+    iget-boolean v1, p0, Lio/appmetrica/analytics/impl/gm;->w:Z
+
+    if-nez v1, :cond_9
+
+    .line 25
+    iget-wide v1, p0, Lio/appmetrica/analytics/impl/gm;->o:J
+
+    .line 26
+    iget-object v3, p0, Lio/appmetrica/analytics/impl/gm;->z:Lio/appmetrica/analytics/impl/Dm;
+
+    .line 27
+    iget v3, v3, Lio/appmetrica/analytics/impl/Dm;->a:I
+
+    int-to-long v3, v3
+
+    add-long/2addr v1, v3
+
+    .line 28
+    sget-object v3, Lio/appmetrica/analytics/impl/dm;->b:Lio/appmetrica/analytics/coreutils/internal/time/SystemTimeProvider;
+
+    invoke-virtual {v3}, Lio/appmetrica/analytics/coreutils/internal/time/SystemTimeProvider;->currentTimeSeconds()J
+
+    move-result-wide v3
+
+    cmp-long v5, v3, v1
+
+    if-lez v5, :cond_2
+
+    :cond_9
+    :goto_2
+    const/4 v0, 0x0
+
+    :cond_a
+    :goto_3
+    return v0
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x5186fcd6 -> :sswitch_5
+        0x947588b -> :sswitch_4
+        0x11dd4578 -> :sswitch_3
+        0x1fa5a420 -> :sswitch_2
+        0x29f23a2f -> :sswitch_1
+        0x4299e995 -> :sswitch_0
+    .end sparse-switch
+.end method
+
+.method public static final a(Ljava/lang/String;)Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    if-eqz p0, :cond_1
+
+    .line 1
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    :goto_1
+    xor-int/2addr p0, v0
+
+    return p0
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zhy.autolayout.AutoRelativeLayout android:gravity="center_vertical" android:id="@id/mLayoutTitle" android:layout_width="match_parent" android:layout_height="100.0px" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="36.0px" android:textStyle="bold|italic" android:textColor="@color/color_ffffff" android:gravity="center" android:id="@id/mCinemaTitle" android:paddingLeft="30.0px" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:singleLine="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </com.zhy.autolayout.AutoRelativeLayout>
+    <com.mobile.brasiltv.view.webview.LollipopFixedWebView android:id="@id/atyWebView" android:background="@color/transparent" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/mLayoutTitle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

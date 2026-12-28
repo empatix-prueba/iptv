@@ -1,0 +1,93 @@
+.class public final Lio/appmetrica/analytics/impl/X2;
+.super Lio/appmetrica/analytics/impl/Di;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    .line 2
+    const-string/jumbo v0, "bool"
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {p0, p1, p2, v0}, Lio/appmetrica/analytics/impl/Di;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lio/appmetrica/analytics/impl/Di;->a:Landroid/content/Context;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getBoolean(I)Z
+
+    .line 10
+    move-result p1
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 14
+    move-result-object p1
+
+    .line 15
+    return-object p1
+.end method
+
+.method public final b(I)Ljava/lang/Boolean;
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lio/appmetrica/analytics/impl/Di;->a:Landroid/content/Context;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getBoolean(I)Z
+
+    .line 10
+    move-result p1
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 14
+    move-result-object p1
+
+    .line 15
+    return-object p1
+.end method
